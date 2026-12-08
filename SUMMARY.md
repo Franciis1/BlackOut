@@ -9,3 +9,4 @@
 * [⚔️ Itens Custom & Encantamentos](itens-custom-and-encantamentos.md)
 * [👑 VIP Blackout+](vip-blackout+.md)
 * [📜 História & Changelog Oficial](historia-and-changelog-oficial.md)
+* [📰 Changelog da Wiki](changelog-da-wiki.md)
