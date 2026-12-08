@@ -33,7 +33,7 @@ reparei, que ficava extremamente pesado, e mesmo assim, continuei!\
 
 <details>
 
-<summary>⚡ BLACKOUT • SLIMEFUN &#x26; A 1.ª BETA ⚡ • # 2024 (MAIO – DEZEMBRO)</summary>
+<summary>⚡ <mark style="color:blue;">BLACKOUT • SLIMEFUN &#x26; A 1.ª BETA</mark> ⚡ • # 2024 (MAIO – DEZEMBRO)</summary>
 
 Depois daqueles primeiros testes malucos no LittleFire, em **Maio de 2024** o projeto ainda passou por uma fase diferente: cheguei a transformar o Discord quase numa Wikipédia de Slimefun com add-ons e texturas, a criar os primeiros cargos de Booster e até a gravar os primeiros vídeos para o TikTok.
 
@@ -89,7 +89,7 @@ Entre **Outubro e Dezembro de 2024** veio a fase mais difícil: tive de abrandar
 
 <details>
 
-<summary>⚡ BLACKOUT • A CORRIDA DAS BETAS ⚡ • # 2025 (JANEIRO – JULHO)</summary>
+<summary>⚡ <mark style="color:cyan;">BLACKOUT • A CORRIDA DAS BETAS</mark> ⚡ • # 2025 (JANEIRO – JULHO)</summary>
 
 Quando entrou **2025**, carreguei a fundo no desenvolvimento! Entre **Janeiro e Fevereiro (Betas 4 a 13)** liguei o chat do jogo ao Discord (`🗺️gchat`), criei as primeiras caixas (**Voto**, **Suprema** e **BlackOut**), os primeiros itens custom (**Mjolnir**, **Set do Poseidon**, **Set do Senhor Destino**), abri a nossa primeira loja e lancei as primeiras 2 raças de teste: **Zeus** e **Capitão Pátria**.
 
@@ -157,7 +157,7 @@ Em **Junho e Julho (Betas 31 a 35)** ainda levei um susto enorme com ficheiros c
 
 <details>
 
-<summary>⚡ TEMPORADA 1 • FINALMENTE ONLINE! ⚡ • # 2025 (JULHO – DEZEMBRO)</summary>
+<summary>⚡ <mark style="color:yellow;">TEMPORADA 1 • FINALMENTE ONLINE!</mark> ⚡ • # 2025 (JULHO – DEZEMBRO)</summary>
 
 A **30 de Julho de 2025** chegou finalmente o dia pelo qual eu tanto tinha trabalhado: **"FINALMENTE!!! Servidor ON!!!!"** Lançámos oficialmente a **Temporada 1** no IP `mc.servidorblackout.cc`, com Raças da Marvel, Pinata Party aos 30 votos, `/ah`, `/bosses`, `/tempo` e o `/warp comunitario` para ajudar quem entrava de novo!
 
@@ -215,7 +215,7 @@ Em **Janeiro de 2026** vendemos o nosso primeiro VIP permanente (ao `Sakani`) e 
 
 <details>
 
-<summary>💥 A CORRUPÇÃO DEVASTADORA • # 25 JANEIRO 2026 (TRAGÉDIA...)</summary>
+<summary>💥 <mark style="color:red;">A CORRUPÇÃO DEVASTADORA</mark> • # 25 JANEIRO 2026 (TRAGÉDIA...)</summary>
 
 Este foi, sem dúvida, **o momento mais difícil de toda a história do BlackOut**. Depois de meses seguidos a trabalhar no servidor sem parar — especialmente um Novembro super desgastante — cheguei ao limite e, por cima disso tudo, aconteceu o pior cenário possível:
 
@@ -229,7 +229,7 @@ Este foi, sem dúvida, **o momento mais difícil de toda a história do BlackOut
 
 <details>
 
-<summary>🔥 O RENASCIMENTO DO BLACKOUT • # 04 FEV – 01 MAR 2026 (RECOMEÇO INCRÍVEL!)</summary>
+<summary>🔥 <mark style="color:pink;">O RENASCIMENTO DO BLACKOUT</mark> • # 04 FEV – 01 MAR 2026 (RECOMEÇO INCRÍVEL!)</summary>
 
 Dez dias depois da tragédia, a **4 de Fevereiro de 2026**, voltei ao `#anúncios` com a mensagem que mudou o destino do servidor para sempre: **o BlackOut não ia acabar — ia renascer das cinzas na Temporada II!**
 
@@ -262,7 +262,7 @@ Dez dias depois da tragédia, a **4 de Fevereiro de 2026**, voltei ao `#anúncio
 
 <details>
 
-<summary>⚡ TEMPORADA 2 • O MAIOR SALTO DO BLACKOUT ⚡ • # 2026 (MARÇO – DEZEMBRO)</summary>
+<summary>⚡ <mark style="color:purple;">TEMPORADA 2 • O MAIOR SALTO DO BLACKOUT</mark> ⚡ • # 2026 (MARÇO – DEZEMBRO)</summary>
 
 
 
@@ -326,11 +326,19 @@ Em **Novembro e Dezembro de 2026**, fechámos o ano em grande: chegou o **Banco 
 
 <details>
 
-<summary>⚡ TEMPORADA 3 • O FUTURO DO BLACKOUT ⚡ • # 25 MARÇO 2027</summary>
+<summary>⚡ <mark style="color:orange;">TEMPORADA 3 • O FUTURO DO BLACKOUT</mark> ⚡ • # 25 MARÇO 2027</summary>
 
 Quando paro para pensar que isto tudo começou em **Janeiro de 2024**, sozinho no Aternos com o nome **LittleFire**, e hoje somos mais de **620 membros** no Discord com um servidor cheio de sistemas únicos… só tenho a agradecer a cada um de vocês!
 
 E a história ainda vai longe: a **Temporada 3 do BlackOut** já tem data marcada para **25 de Março de 2027**! Obrigado por jogarem, apoiarem e fazerem parte desta família. Seguimos juntos! ⚡ — **Franciis\_**
+
+</details>
+
+<details>
+
+<summary>🌱 <mark style="color:green;">TEMPORADA 4 • POR VIR...</mark> • # EM BREVE</summary>
+
+O próximo grande capítulo do BlackOut ainda está a ser escrito… fica atento ao Discord para descobrires o que vem a caminho depois da Temporada 3! ⚡
 
 </details>
 
