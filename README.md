@@ -31,6 +31,76 @@ reparei, que ficava extremamente pesado, e mesmo assim, continuei!\
 
 </details>
 
+<details>
+
+<summary>⚡ BLACKOUT • SLIMEFUN &#x26; A 1.ª BETA ⚡ • # 2024 (MAIO – DEZEMBRO)</summary>
+
+Depois daqueles primeiros testes malucos no LittleFire, em **Maio de 2024** o projeto ainda passou por uma fase diferente: cheguei a transformar o Discord quase numa Wikipédia de Slimefun com add-ons e texturas, a criar os primeiros cargos de Booster e até a gravar os primeiros vídeos para o TikTok.
+
+Mas no fundo eu sabia o que queria mesmo fazer. A **31 de Agosto de 2024**, decidi de vez: **o BlackOut ia ser o nosso próprio servidor Survival com itens custom!**
+
+Nos dias **16 e 17 de Setembro de 2024** abri finalmente a **1.ª Beta oficial** (ainda no Aternos, na versão `1.20.4`, no antigo IP `BlackoutPT.aternos.me`) e dei a tag exclusiva **Beta** a quem acreditou e entrou comigo desde o primeiro dia.
+
+Entre **Outubro e Dezembro de 2024** veio a fase mais difícil: tive de abrandar um pouco porque estava a trabalhar para juntar dinheiro para um host pago e para comprar um portátil novo (consegui o meu **Acer Nitro V15** em Novembro!) para finalmente conseguir desenvolver o servidor sem travar tudo. Ainda assim nunca parei de ter ideias — a **4 de Novembro** falei pela primeira vez nas **Raças**, a **25 de Novembro** anunciei a nossa primeira **Wiki**, e a **23 de Dezembro** lancei a **Beta 2** com um Spawn completamente novo!
+
+</details>
+
+<details>
+
+<summary>⚡ BLACKOUT • A CORRIDA DAS BETAS ⚡ • # 2025 (JANEIRO – JULHO)</summary>
+
+Quando entrou **2025**, carreguei a fundo no desenvolvimento! Entre **Janeiro e Fevereiro (Betas 4 a 13)** liguei o chat do jogo ao Discord (`🗺️gchat`), criei as primeiras caixas (**Voto**, **Suprema** e **BlackOut**), os primeiros itens custom (**Mjolnir**, **Set do Poseidon**, **Set do Senhor Destino**), abri a nossa primeira loja e lancei as primeiras 2 raças de teste: **Zeus** e **Capitão Pátria**.
+
+Em **Março e Abril (Betas 16 a 23)** o servidor começou a ganhar alma própria: meti o sistema de `/skills`, `/warps`, `/bosses`, `/votar`, suporte para **Bedrock** e, a **28 de Abril de 2025**, tomei uma das melhores decisões de sempre — **transformar todo o sistema de Raças em personagens da Marvel** (`Flash`, `Hulk`, `Magneto`, `Groot`, `Venom`...).
+
+Em **Maio (Betas 24 a 30)** atualizei tudo para a **1.21.4**, meti biomas custom, o primeiro Boss do End e anunciei oficialmente que o BlackOut ia funcionar por **Temporadas**.
+
+Em **Junho e Julho (Betas 31 a 35)** ainda levei um susto enorme com ficheiros corrompidos que me obrigou a refazer o Spawn de raiz — mas em vez de desistir, fiz upgrade para hardware dedicado, criei o Lobby de fallback com parkour e música, a **Prisão do BlackOut** e itens épicos como o **Tribaiacu** e a **Prisão do Lamento**!
+
+</details>
+
+<details>
+
+<summary>⚡ TEMPORADA 1 • FINALMENTE ONLINE! ⚡ • # 2025 (JULHO – DEZEMBRO)</summary>
+
+A **30 de Julho de 2025** chegou finalmente o dia pelo qual eu tanto tinha trabalhado: **"FINALMENTE!!! Servidor ON!!!!"** Lançámos oficialmente a **Temporada 1** no IP `mc.servidorblackout.cc`, com Raças da Marvel, Pinata Party aos 30 votos, `/ah`, `/bosses`, `/tempo` e o `/warp comunitario` para ajudar quem entrava de novo!
+
+Entre **Agosto e Outubro**, fui ouvindo as vossas sugestões no Discord e lançando atualizações atrás de atualizações: subi as `/skills` até nível 200, meti a **Picareta 3x3**, a **Caixa Surpresa** grátis a cada 30 minutos, o Boss **Super Esqueleto Wither**, o `/tempoboss` e passei a proteção de terrenos para a **Pá de Ouro**.
+
+Em **Novembro e Dezembro** demos outro salto gigante: migrei a base de dados para **MySQL**, criei o IP `pe.servidorblackout.cc:19296` para Bedrock, lancei os **Torneios Diários (`/torneios`)**, a lendária **Necrolâmina** (que ignora Totens!), a raça **Super-Homem**, os **Clãs (`/clans`)** e reabri o **The End**! No final de Dezembro já éramos **300+ membros** no Discord e mudámos para a **Zynox Host**.
+
+Em **Janeiro de 2026** vendemos o nosso primeiro VIP permanente (ao `Sakani`) e ainda adicionei 5 raças novas (**Daredevil, Homem de Gelo, Homem de Ferro, Tocha Humana e Deadpool**). Infelizmente, a **25 de Janeiro**, tivemos um problema de corrupção nos dados dos jogadores. Custou imenso, mas olhei para a frente e decidi: **vamos fazer a maior Temporada 2 de sempre!**
+
+</details>
+
+<details>
+
+<summary>⚡ TEMPORADA 2 • O MAIOR SALTO DO BLACKOUT ⚡ • # 2026 (MARÇO – DEZEMBRO)</summary>
+
+A **1 de Março de 2026** abrimos as portas da **Temporada 2**! Veio com um mundo enorme de **`45k × 45k`**, novo Spawn, a **Caixa da Marvel**, a **Moeda de Raça** e um monte de receitas novas.
+
+Entre **Março e Julho**, o servidor cresceu como nunca: chegaram armas absurdas como a **Manopla do Infinito**, **Asas do Falcão**, **Buraco Negro** e o **Localizador**; expandi as `/tags` para mais de 40; meti **Vein Miner** (com Eficiência 5) e **Simple Voice Chat** para o pessoal falar por voz no jogo com a tecla `V`! E ainda entraram 5 raças novas: **Doutor Estranho**, **Homem-Formiga**, **Anciã Suprema**, **Homem-Aranha** e **Nick Fury**!
+
+De **Agosto a Outubro**, passámos dos **550 membros** no Discord, lancei o **Altar (`/altar`)**, a Scoreboard roxa (`/sb`), e em **Setembro** simplifiquei tudo num único passe mensal super completo: o **`Blackout+`**! Também ativei suporte a clientes **Forge**, lancei o evento de **Halloween** com a raça exclusiva **Batman** e comecei os testes dos **Encantamentos até Nível 10**.
+
+Em **Novembro e Dezembro de 2026**, fechámos o ano em grande: chegou o **Banco (`/banco`)** com juros (e cuidado que ao morrer perdes 10% do que levares fora do banco!), a **Caixa Geradores**, as **Montarias 3D**, a nossa **nova Loja Oficial (`loja.servidorblackout.cc`)**, o **Evento de Natal (`/natal`)** com o Boss **Pai Natal** e o **Reset do End & Nether** marcado para **25 de Dezembro**!
+
+</details>
+
+<details>
+
+<summary>⚡ TEMPORADA 3 • O FUTURO DO BLACKOUT ⚡ • # 25 MARÇO 2027</summary>
+
+Quando paro para pensar que isto tudo começou em **Janeiro de 2024**, sozinho no Aternos com o nome **LittleFire**, e hoje somos mais de **620 membros** no Discord com um servidor cheio de sistemas únicos… só tenho a agradecer a cada um de vocês!
+
+E a história ainda vai longe: a **Temporada 3 do BlackOut** já tem data marcada para **25 de Março de 2027**! Obrigado por jogarem, apoiarem e fazerem parte desta família. Seguimos juntos! ⚡ — **Franciis\_**
+
+</details>
+
+
+
+
+
 ## ⚡Bem-vindo à Wiki do BlackOut!
 
 Este é o melhor servidor, que tu vais encontrar até hoje! Leia a wiki e fique a saber da historia! Este servidor contém, raças, torneios, clans, e um survival épico com itens customizados!
