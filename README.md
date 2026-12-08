@@ -37,11 +37,35 @@ reparei, que ficava extremamente pesado, e mesmo assim, continuei!\
 
 Depois daqueles primeiros testes malucos no LittleFire, em **Maio de 2024** o projeto ainda passou por uma fase diferente: cheguei a transformar o Discord quase numa Wikipédia de Slimefun com add-ons e texturas, a criar os primeiros cargos de Booster e até a gravar os primeiros vídeos para o TikTok.
 
+
+
+<figure><img src=".gitbook/assets/01_2024_slimefun.png" alt=""><figcaption><p>05 Set 2024 · Spoiler do add-on custom do Slimefun</p></figcaption></figure>
+
 Mas no fundo eu sabia o que queria mesmo fazer. A **31 de Agosto de 2024**, decidi de vez: **o BlackOut ia ser o nosso próprio servidor Survival com itens custom!**
 
 Nos dias **16 e 17 de Setembro de 2024** abri finalmente a **1.ª Beta oficial** (ainda no Aternos, na versão `1.20.4`, no antigo IP `BlackoutPT.aternos.me`) e dei a tag exclusiva **Beta** a quem acreditou e entrou comigo desde o primeiro dia.
 
+
+
+<figure><img src=".gitbook/assets/02_2024_beta1.png" alt=""><figcaption><p>16 Set 2024 · Véspera da 1.ª Beta oficial</p></figcaption></figure>
+
+
+
 Entre **Outubro e Dezembro de 2024** veio a fase mais difícil: tive de abrandar um pouco porque estava a trabalhar para juntar dinheiro para um host pago e para comprar um portátil novo (consegui o meu **Acer Nitro V15** em Novembro!) para finalmente conseguir desenvolver o servidor sem travar tudo. Ainda assim nunca parei de ter ideias — a **4 de Novembro** falei pela primeira vez nas **Raças**, a **25 de Novembro** anunciei a nossa primeira **Wiki**, e a **23 de Dezembro** lancei a **Beta 2** com um Spawn completamente novo!
+
+<figure><img src=".gitbook/assets/03_2024_racas_teaser.png" alt=""><figcaption><p>04 Nov 2024 · Primeiro teaser das Raças no BlackOut</p></figcaption></figure>
+
+
+
+
+
+
+
+<figure><img src=".gitbook/assets/04_2024_beta2_spawn.png" alt=""><figcaption><p>23 Dez 2024 · Novo Spawn da Beta 2</p></figcaption></figure>
+
+
+
+
 
 </details>
 
@@ -51,11 +75,29 @@ Entre **Outubro e Dezembro de 2024** veio a fase mais difícil: tive de abrandar
 
 Quando entrou **2025**, carreguei a fundo no desenvolvimento! Entre **Janeiro e Fevereiro (Betas 4 a 13)** liguei o chat do jogo ao Discord (`🗺️gchat`), criei as primeiras caixas (**Voto**, **Suprema** e **BlackOut**), os primeiros itens custom (**Mjolnir**, **Set do Poseidon**, **Set do Senhor Destino**), abri a nossa primeira loja e lancei as primeiras 2 raças de teste: **Zeus** e **Capitão Pátria**.
 
+
+
+<figure><img src=".gitbook/assets/05_2025_beta5_caixas.png" alt=""><figcaption><p>07 Jan 2025 · Beta 5: Caixas Voto, Suprema e BlackOut</p></figcaption></figure>
+
+
+
 Em **Março e Abril (Betas 16 a 23)** o servidor começou a ganhar alma própria: meti o sistema de `/skills`, `/warps`, `/bosses`, `/votar`, suporte para **Bedrock** e, a **28 de Abril de 2025**, tomei uma das melhores decisões de sempre — **transformar todo o sistema de Raças em personagens da Marvel** (`Flash`, `Hulk`, `Magneto`, `Groot`, `Venom`...).
 
 Em **Maio (Betas 24 a 30)** atualizei tudo para a **1.21.4**, meti biomas custom, o primeiro Boss do End e anunciei oficialmente que o BlackOut ia funcionar por **Temporadas**.
 
+
+
+<figure><img src=".gitbook/assets/06_2025_terralith_biomas.png" alt=""><figcaption><p>21 Mai 2025 · Mundos personalizados e biomas novos (1.21.4)</p></figcaption></figure>
+
+
+
 Em **Junho e Julho (Betas 31 a 35)** ainda levei um susto enorme com ficheiros corrompidos que me obrigou a refazer o Spawn de raiz — mas em vez de desistir, fiz upgrade para hardware dedicado, criei o Lobby de fallback com parkour e música, a **Prisão do BlackOut** e itens épicos como o **Tribaiacu** e a **Prisão do Lamento**!
+
+<figure><img src=".gitbook/assets/07_2025_prisao_blackout.png" alt=""><figcaption><p>21 Jul 2025 · A Prisão do BlackOut</p></figcaption></figure>
+
+
+
+
 
 </details>
 
@@ -67,9 +109,27 @@ A **30 de Julho de 2025** chegou finalmente o dia pelo qual eu tanto tinha traba
 
 Entre **Agosto e Outubro**, fui ouvindo as vossas sugestões no Discord e lançando atualizações atrás de atualizações: subi as `/skills` até nível 200, meti a **Picareta 3x3**, a **Caixa Surpresa** grátis a cada 30 minutos, o Boss **Super Esqueleto Wither**, o `/tempoboss` e passei a proteção de terrenos para a **Pá de Ouro**.
 
+<figure><img src=".gitbook/assets/08_2025_t1_boss_wither.png" alt=""><figcaption><p>03 Ago 2025 · Primeiro Boss ativo: Super Esqueleto Wither</p></figcaption></figure>
+
+
+
+
+
 Em **Novembro e Dezembro** demos outro salto gigante: migrei a base de dados para **MySQL**, criei o IP `pe.servidorblackout.cc:19296` para Bedrock, lancei os **Torneios Diários (`/torneios`)**, a lendária **Necrolâmina** (que ignora Totens!), a raça **Super-Homem**, os **Clãs (`/clans`)** e reabri o **The End**! No final de Dezembro já éramos **300+ membros** no Discord e mudámos para a **Zynox Host**.
 
-Em **Janeiro de 2026** vendemos o nosso primeiro VIP permanente (ao `Sakani`) e ainda adicionei 5 raças novas (**Daredevil, Homem de Gelo, Homem de Ferro, Tocha Humana e Deadpool**). Infelizmente, a **25 de Janeiro**, tivemos um problema de corrupção nos dados dos jogadores. Custou imenso, mas olhei para a frente e decidi: **vamos fazer a maior Temporada 2 de sempre!**
+
+
+<figure><img src=".gitbook/assets/09_2025_t1_300_membros.png" alt=""><figcaption><p>20 Dez 2025 · Marco dos 300 membros &#x26; Natal 2025</p></figcaption></figure>
+
+
+
+Em **Janeiro de 2026** vendemos o nosso primeiro VIP permanente (ao `Sakani`) e ainda adicionei 5 raças novas (**Daredevil, Homem de Gelo, Homem de Ferro, Tocha Humana e Deadpool**). Infelizmente, a **25 de Janeiro**, tivemos um problema de corrupção nos dados dos jogadores. Custou imenso, mas olhei para a frente e decidi: **vamos fazer a maior Temporada2 de sempre!**
+
+
+
+<figure><img src=".gitbook/assets/10_2026_t1_5_racas.png" alt=""><figcaption><p>21 Jan 2026 · Menu das Raças BlackOut com 5 novas raças</p></figcaption></figure>
+
+
 
 </details>
 
@@ -77,13 +137,51 @@ Em **Janeiro de 2026** vendemos o nosso primeiro VIP permanente (ao `Sakani`) e 
 
 <summary>⚡ TEMPORADA 2 • O MAIOR SALTO DO BLACKOUT ⚡ • # 2026 (MARÇO – DEZEMBRO)</summary>
 
+
+
 A **1 de Março de 2026** abrimos as portas da **Temporada 2**! Veio com um mundo enorme de **`45k × 45k`**, novo Spawn, a **Caixa da Marvel**, a **Moeda de Raça** e um monte de receitas novas.
+
+
+
+<figure><img src=".gitbook/assets/11_2026_t2_lancamento.png" alt=""><figcaption><p>01 Mar 2026 · Estreia da Temporada 2 e novos ranks</p></figcaption></figure>
+
+
 
 Entre **Março e Julho**, o servidor cresceu como nunca: chegaram armas absurdas como a **Manopla do Infinito**, **Asas do Falcão**, **Buraco Negro** e o **Localizador**; expandi as `/tags` para mais de 40; meti **Vein Miner** (com Eficiência 5) e **Simple Voice Chat** para o pessoal falar por voz no jogo com a tecla `V`! E ainda entraram 5 raças novas: **Doutor Estranho**, **Homem-Formiga**, **Anciã Suprema**, **Homem-Aranha** e **Nick Fury**!
 
 De **Agosto a Outubro**, passámos dos **550 membros** no Discord, lancei o **Altar (`/altar`)**, a Scoreboard roxa (`/sb`), e em **Setembro** simplifiquei tudo num único passe mensal super completo: o **`Blackout+`**! Também ativei suporte a clientes **Forge**, lancei o evento de **Halloween** com a raça exclusiva **Batman** e comecei os testes dos **Encantamentos até Nível 10**.
 
+
+
+<figure><img src=".gitbook/assets/12_2026_t2_altar_blackout_plus.png" alt=""><figcaption><p>01 Set 2026 · Update de Setembro: /altar e novo VIP BlackOut+</p></figcaption></figure>
+
+
+
+
+
+
+
+
+
+<figure><img src=".gitbook/assets/13_2026_t2_halloween_batman.png" alt=""><figcaption><p>03 Out 2026 · Evento Halloween 2026 &#x26; Raça Batman</p></figcaption></figure>
+
+
+
 Em **Novembro e Dezembro de 2026**, fechámos o ano em grande: chegou o **Banco (`/banco`)** com juros (e cuidado que ao morrer perdes 10% do que levares fora do banco!), a **Caixa Geradores**, as **Montarias 3D**, a nossa **nova Loja Oficial (`loja.servidorblackout.cc`)**, o **Evento de Natal (`/natal`)** com o Boss **Pai Natal** e o **Reset do End & Nether** marcado para **25 de Dezembro**!
+
+
+
+<figure><img src=".gitbook/assets/14_2026_t2_banco_update12.png" alt=""><figcaption><p>23 Nov 2026 · Update #12: Banco (/banco), Geradores e Ações</p></figcaption></figure>
+
+
+
+
+
+<figure><img src=".gitbook/assets/15_2026_t2_natal_treno.png" alt=""><figcaption><p>01 Dez 2026 · Evento de Natal: Caixa Natalina &#x26; Montaria Trenó</p></figcaption></figure>
+
+
+
+
 
 </details>
 
