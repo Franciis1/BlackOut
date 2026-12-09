@@ -39,7 +39,7 @@ Mas no fundo eu sabia o que queria mesmo fazer. A **31 de Agosto de 2024**, deci
 
 <figure><img src=".gitbook/assets/16_2024_menu_ajuda.png" alt=""><figcaption><p>04 Set 2024 · Primeiro menu /ajuda do BlackOut</p></figcaption></figure>
 
-
+<figure><img src=".gitbook/assets/36_geral_2024_caixas_ceu.png" alt=""><figcaption><p>07 Set 2024 · "Ficou lindu :)" — Plataforma das primeiras caixas no céu</p></figcaption></figure>
 
 <figure><img src=".gitbook/assets/17_2024_slimefun_design.png" alt=""><figcaption><p>13 Set 2024 · Novo design do livro Slimefun</p></figcaption></figure>
 
@@ -51,7 +51,7 @@ Nos dias **16 e 17 de Setembro de 2024** abri finalmente a **1.ª Beta oficial**
 
 <figure><img src=".gitbook/assets/02_2024_beta1.png" alt=""><figcaption><p>16 Set 2024 · Véspera da 1.ª Beta oficial</p></figcaption></figure>
 
-
+<figure><img src=".gitbook/assets/37_geral_2024_primeiros_betas.png" alt=""><figcaption><p>17 Set 2024 · "Os primeiros betas :)" — JONIYT, Franciis_ e gorilaasaanjo</p></figcaption></figure>
 
 Entre **Outubro e Dezembro de 2024** veio a fase mais difícil: tive de abrandar um pouco porque estava a trabalhar para juntar dinheiro para um host pago e para comprar um portátil novo (consegui o meu **Acer Nitro V15** em Novembro!) para finalmente conseguir desenvolver o servidor sem travar tudo. Ainda assim nunca parei de ter ideias — a **4 de Novembro** falei pela primeira vez nas **Raças**, a **25 de Novembro** anunciei a nossa primeira **Wiki**, e a **23 de Dezembro** lancei a **Beta 2** com um Spawn completamente novo!
 
@@ -95,7 +95,19 @@ Quando entrou **2025**, carreguei a fundo no desenvolvimento! Entre **Janeiro e 
 
 
 
+
+
+<figure><img src=".gitbook/assets/38_geral_2025_ajuda_racas.png" alt=""><figcaption><p>20 Fev 2025 · "De volta!!!" — Menu /ajuda das Raças na Beta</p></figcaption></figure>
+
+
+
+<figure><img src=".gitbook/assets/39_geral_2025_ajuda_staff.png" alt=""><figcaption><p>20 Fev 2025 · "Epahh que lindooo!" — Hierarquia da Staff na Beta</p></figcaption></figure>
+
 Em **Março e Abril (Betas 16 a 23)** o servidor começou a ganhar alma própria: meti o sistema de `/skills`, `/warps`, `/bosses`, `/votar`, suporte para **Bedrock** e, a **28 de Abril de 2025**, tomei uma das melhores decisões de sempre — **transformar todo o sistema de Raças em personagens da Marvel** (`Flash`, `Hulk`, `Magneto`, `Groot`, `Venom`...).
+
+
+
+<figure><img src=".gitbook/assets/40_geral_2025_museu_beta.png" alt=""><figcaption><p>Mar 2025 · "Tempos antigos dentro da beta!" — Itens clássicos que já não existem</p></figcaption></figure>
 
 
 
@@ -163,6 +175,10 @@ A **30 de Julho de 2025** chegou finalmente o dia pelo qual eu tanto tinha traba
 
 
 
+
+
+
+
 Entre **Agosto e Outubro**, fui ouvindo as vossas sugestões no Discord e lançando atualizações atrás de atualizações: subi as `/skills` até nível 200, meti a **Picareta 3x3**, a **Caixa Surpresa** grátis a cada 30 minutos, o Boss **Super Esqueleto Wither**, o `/tempoboss` e passei a proteção de terrenos para a **Pá de Ouro**.
 
 <figure><img src=".gitbook/assets/08_2025_t1_boss_wither.png" alt=""><figcaption><p>03 Ago 2025 · Primeiro Boss ativo: Super Esqueleto Wither</p></figcaption></figure>
@@ -172,6 +188,14 @@ Entre **Agosto e Outubro**, fui ouvindo as vossas sugestões no Discord e lança
 
 
 Em **Novembro e Dezembro** demos outro salto gigante: migrei a base de dados para **MySQL**, criei o IP `pe.servidorblackout.cc:19296` para Bedrock, lancei os **Torneios Diários (`/torneios`)**, a lendária **Necrolâmina** (que ignora Totens!), a raça **Super-Homem**, os **Clãs (`/clans`)** e reabri o **The End**! No final de Dezembro já éramos **300+ membros** no Discord e mudámos para a **Zynox Host**.
+
+
+
+<figure><img src=".gitbook/assets/41_geral_2025_t1_por_do_sol.png" alt=""><figcaption><p>02 Dez 2025 · Pôr do sol na Temporada 1 com jogadores online</p></figcaption></figure>
+
+
+
+
 
 <figure><img src=".gitbook/assets/29_2025_t1_novo_end.png" alt=""><figcaption><p>Dez 2025 · Reabertura do Novo The End (Temporada 1)</p></figcaption></figure>
 
@@ -195,9 +219,11 @@ Em **Janeiro de 2026** vendemos o nosso primeiro VIP permanente (ao `Sakani`) e 
 
 
 
+<figure><img src=".gitbook/assets/42_geral_2026_t1_base_jogadores.png" alt=""><figcaption><p>12 Jan 2026 · "Atualidade;" — Jogadores reunidos na base durante X2 Skills</p></figcaption></figure>
 
 
 
+<figure><img src=".gitbook/assets/43_geral_2026_t1_pre_corrupcao.png" alt=""><figcaption><p>20 Jan 2026 · "Venha jogar!" — 5 dias antes da grande corrupção</p></figcaption></figure>
 
 <figure><img src=".gitbook/assets/10_2026_t1_5_racas.png" alt=""><figcaption><p>21 Jan 2026 · Menu das Raças BlackOut com 5 novas raças</p></figcaption></figure>
 
@@ -244,11 +270,19 @@ Dez dias depois da tragédia, a **4 de Fevereiro de 2026**, voltei ao `#anúncio
 
 
 
-<figure><img src=".gitbook/assets/33_2026_renascimento_t2_spawn2.png" alt=""><figcaption><p>01 Mar 2026 · O novo Spawn épico do Renascimento pronto para a Temporada 2</p></figcaption></figure>
+<figure><img src=".gitbook/assets/33_2026_renascimento_t2_spawn2.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src=".gitbook/assets/44_geral_2026_t2_que_bela_coisa.png" alt=""><figcaption><p>18 Mar 2026 · "que bela coisa!" — Spawn da Temporada 2 com 7 jogadores online</p></figcaption></figure>
 
 
 
->
+18 Mar 2026 · "que bela coisa!" — Spawn da Temporada 2 com 7 jogadores online
+
+
+
+
+
+
 
 </details>
 
@@ -271,6 +305,14 @@ Entre **Março e Julho**, o servidor cresceu como nunca: chegaram armas absurdas
 
 
 <figure><img src=".gitbook/assets/34_2026_t2_manopla_infinito.png" alt=""><figcaption><p>Mar–Jul 2026 · Manopla do Infinito e armas custom no /ah da Temporada 2</p></figcaption></figure>
+
+<figure><img src=".gitbook/assets/45_geral_2026_t2_9_online.png" alt=""><figcaption><p>27 Mai 2026 · "9 pessoas online!" — Celebração no Spawn da Temporada 2</p></figcaption></figure>
+
+
+
+
+
+<figure><img src=".gitbook/assets/46_geral_2026_t2_queridos_staff.png" alt=""><figcaption><p>28 Mai 2026 · "os meus queridos da staff" — Franciis_, Ruca112001, GonkaPT e tuba_play2</p></figcaption></figure>
 
 
 
@@ -299,6 +341,8 @@ De **Agosto a Outubro**, passámos dos **550 membros** no Discord, lancei o **Al
 
 
 Em **Novembro e Dezembro de 2026**, fechámos o ano em grande: chegou o **Banco (`/banco`)** com juros (e cuidado que ao morrer perdes 10% do que levares fora do banco!), a **Caixa Geradores**, as **Montarias 3D**, a nossa **nova Loja Oficial (`loja.servidorblackout.cc`)**, o **Evento de Natal (`/natal`)** com o Boss **Pai Natal** e o **Reset do End & Nether** marcado para **25 de Dezembro**!
+
+<figure><img src=".gitbook/assets/47_geral_2026_t2_caixas_chuva.png" alt=""><figcaption><p>14 Nov 2026 · Praça das Caixas na Temporada 2 com 9 online e chuva de chaves</p></figcaption></figure>
 
 
 

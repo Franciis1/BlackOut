@@ -4,6 +4,12 @@ Registo oficial de todas as atualizações, melhorias e marcos históricos publi
 
 ***
 
+#### `v1.5` — 08 Dez 2026 · +12 Memórias Reais do `#geral`
+
+* `📸 FOTOS` Adicionadas **12 fotos históricas inéditas** encontradas no `#💭geral` (os primeiros 3 jogadores da Beta em Set 2024, o museu de itens antigos, bases de jogadores, _"9 pessoas online!"_ e homenagem à Staff) — total de **47 fotos reais** na história!
+
+***
+
 ### `v1.4` — 08 Dez 2026 · Títulos Coloridos & Temporada 4
 
 * `✨ NOVO` Todos os 10 capítulos da história coloridos por era (Azul, Ciano, Amarelo, Vermelho, Rosa, Roxo, Laranja e Verde).
