@@ -4,6 +4,12 @@ Registo oficial de todas as atualizações, melhorias e marcos históricos publi
 
 ***
 
+#### `v1.6` — 09 Dez 2026 · +19 Relíquias Inéditas do Google Drive (2023–2026)
+
+* `📸 FOTOS` Adicionadas **19 fotos históricas inéditas** recuperadas do Google Drive oficial — incluindo registos raríssimos de **2023** (`Inicio do projeto.png` e Véspera de Natal `24-12`), bastidores do painel da **Zynox Hosting**, arena do Dragão de Lava, marco dos **627 jogadores únicos** e panoramas do Spawn com shaders — elevando a Wiki para **66 fotos 100% reais**!
+
+***
+
 #### `v1.5` — 08 Dez 2026 · +12 Memórias Reais do `#geral`
 
 * `📸 FOTOS` Adicionadas **12 fotos históricas inéditas** encontradas no `#💭geral` (os primeiros 3 jogadores da Beta em Set 2024, o museu de itens antigos, bases de jogadores, _"9 pessoas online!"_ e homenagem à Staff) — total de **47 fotos reais** na história!

@@ -18,8 +18,48 @@ LittleFire, foi o primeiro nome, que foi usado, para representar! E este era o d
 <figure><img src=".gitbook/assets/image (1).png" alt=""><figcaption><p>ISTO CLARO, EM 20/1/2024</p></figcaption></figure>
 
 Era para ser um servidor de slimefun, com todos os add-ons! mas logo logo\
-reparei, que ficava extremamente pesado, e mesmo assim, continuei!\
-&#x20;                               <br>
+reparei, que ficava extremamente pesado, e mesmo assim, continuei!
+
+
+
+
+
+<figure><img src=".gitbook/assets/49_drive_2023_prototipo_itens.png" alt=""><figcaption><p>05 Jul 2023 · Pré-história: Mundo de testes dos primeiros itens customizados</p></figcaption></figure>
+
+
+
+
+
+<figure><img src=".gitbook/assets/50_drive_2023_halloween_origem.png" alt=""><figcaption><p>09 Out 2023 · Arte promocional de Halloween antes mesmo de nascer o BlackOut</p></figcaption></figure>
+
+
+
+
+
+<figure><img src=".gitbook/assets/51_drive_2023_inicio_do_projeto.png" alt=""><figcaption><p>Dez 2023 · "Inicio do projeto.png" — A primeira caverna escavada onde tudo começou</p></figcaption></figure>
+
+
+
+
+
+\
+&#x20;                              &#x20;
+
+
+
+<figure><img src=".gitbook/assets/52_drive_2023_base_natal_24_12.png" alt=""><figcaption><p>24 Dez 2023 · "Projeto 24-12.png" — A primeira base subterrânea na Véspera de Natal</p></figcaption></figure>
+
+
+
+
+
+
+
+
+
+
+
+<br>
 
 </details>
 
@@ -111,6 +151,24 @@ Em **Março e Abril (Betas 16 a 23)** o servidor começou a ganhar alma própria
 
 
 
+<figure><img src=".gitbook/assets/53_drive_2025_beta_spawn_qrcode.png" alt=""><figcaption><p>23 Mar 2025 · Spawn de mármore da Beta com QR Code do Discord dentro do jogo</p></figcaption></figure>
+
+
+
+
+
+<figure><img src=".gitbook/assets/54_drive_2025_beta_mural_itens.png" alt=""><figcaption><p>28 Mar 2025 · Mural gigante no Spawn com os itens custom e o /trocador</p></figcaption></figure>
+
+
+
+
+
+<figure><img src=".gitbook/assets/55_drive_2025_beta_super_anjo.png" alt=""><figcaption><p>03 Abr 2025 · Desbloqueio da raça "Caído do céu?! ✠ Super Anjo ✠" entre as caixas</p></figcaption></figure>
+
+
+
+
+
 <figure><img src=".gitbook/assets/22_2025_beta20_bedrock.png" alt=""><figcaption><p>05 Abr 2025 · Beta 20: Chegada do suporte Bedrock!</p></figcaption></figure>
 
 <figure><img src=".gitbook/assets/23_2025_thumbnail_oficial.png" alt=""><figcaption><p>Mai 2025 · Thumbnail oficial do BlackOut</p></figcaption></figure>
@@ -189,6 +247,10 @@ Entre **Agosto e Outubro**, fui ouvindo as vossas sugestões no Discord e lança
 
 Em **Novembro e Dezembro** demos outro salto gigante: migrei a base de dados para **MySQL**, criei o IP `pe.servidorblackout.cc:19296` para Bedrock, lancei os **Torneios Diários (`/torneios`)**, a lendária **Necrolâmina** (que ignora Totens!), a raça **Super-Homem**, os **Clãs (`/clans`)** e reabri o **The End**! No final de Dezembro já éramos **300+ membros** no Discord e mudámos para a **Zynox Host**.
 
+<figure><img src=".gitbook/assets/56_drive_2025_t1_super_homem_lore.png" alt=""><figcaption><p>27 Nov 2025 · Carta original de poderes da raça Super-Homem</p></figcaption></figure>
+
+
+
 
 
 <figure><img src=".gitbook/assets/41_geral_2025_t1_por_do_sol.png" alt=""><figcaption><p>02 Dez 2025 · Pôr do sol na Temporada 1 com jogadores online</p></figcaption></figure>
@@ -205,9 +267,27 @@ Em **Novembro e Dezembro** demos outro salto gigante: migrei a base de dados par
 
 
 
+<figure><img src=".gitbook/assets/57_drive_2025_t1_spawn_greco_staff.png" alt=""><figcaption><p>14 Dez 2025 · Spawn Greco-Romano da Temporada 1 com a Staff reunida em call</p></figcaption></figure>
+
+
+
+<figure><img src=".gitbook/assets/58_drive_2025_t1_tesouro_natalino.png" alt=""><figcaption><p>14 Dez 2025 · Caixa Tesouro Natalino 2025 (Botas do Encanto do Noel)</p></figcaption></figure>
+
+
+
 
 
 <figure><img src=".gitbook/assets/09_2025_t1_300_membros.png" alt=""><figcaption><p>20 Dez 2025 · Marco dos 300 membros &#x26; Natal 2025</p></figcaption></figure>
+
+<figure><img src=".gitbook/assets/59_drive_2025_t1_8_online_dez.png" alt=""><figcaption><p>22 Dez 2025 · 8 jogadores online no auge de Dezembro da Temporada 1</p></figcaption></figure>
+
+<figure><img src=".gitbook/assets/60_drive_2025_t1_painel_zynox.png" alt=""><figcaption><p>28 Dez 2025 · Bastidores: Painel da Zynox Hosting (Survival, Proxy &#x26; RPG)</p></figcaption></figure>
+
+
+
+
+
+<figure><img src=".gitbook/assets/61_drive_2025_t1_arena_dragao_lava.png" alt=""><figcaption><p>30 Dez 2025 · Arena subterrânea gigante do Dragão sobre lava</p></figcaption></figure>
 
 
 
@@ -264,6 +344,8 @@ Dez dias depois da tragédia, a **4 de Fevereiro de 2026**, voltei ao `#anúncio
 
 <figure><img src=".gitbook/assets/32_2026_renascimento_t2_spawn1.png" alt=""><figcaption><p>Fev 2026 · Construção do novo Spawn do Renascimento (Temporada 2)</p></figcaption></figure>
 
+<figure><img src=".gitbook/assets/62_drive_2026_t2_banner_oficial.png" alt=""><figcaption><p>05 Mar 2026 · Banner oficial de apresentação da Temporada 2</p></figcaption></figure>
+
 
 
 
@@ -279,6 +361,10 @@ Dez dias depois da tragédia, a **4 de Fevereiro de 2026**, voltei ao `#anúncio
 18 Mar 2026 · "que bela coisa!" — Spawn da Temporada 2 com 7 jogadores online
 
 
+
+
+
+<figure><img src=".gitbook/assets/63_drive_2026_t2_catedral_dia.png" alt=""><figcaption><p>29 Mar 2026 · Catedral gótica roxa do Spawn da Temporada 2 (141 jogadores únicos)</p></figcaption></figure>
 
 
 
@@ -302,6 +388,10 @@ A **1 de Março de 2026** abrimos as portas da **Temporada 2**! Veio com um mund
 
 Entre **Março e Julho**, o servidor cresceu como nunca: chegaram armas absurdas como a **Manopla do Infinito**, **Asas do Falcão**, **Buraco Negro** e o **Localizador**; expandi as `/tags` para mais de 40; meti **Vein Miner** (com Eficiência 5) e **Simple Voice Chat** para o pessoal falar por voz no jogo com a tecla `V`! E ainda entraram 5 raças novas: **Doutor Estranho**, **Homem-Formiga**, **Anciã Suprema**, **Homem-Aranha** e **Nick Fury**!
 
+<figure><img src=".gitbook/assets/64_drive_2026_t2_menu_hulk_smash.png" alt=""><figcaption><p>04 Mai 2026 · Menu /raças da Temporada 2 (Hulk Smash)</p></figcaption></figure>
+
+
+
 
 
 <figure><img src=".gitbook/assets/34_2026_t2_manopla_infinito.png" alt=""><figcaption><p>Mar–Jul 2026 · Manopla do Infinito e armas custom no /ah da Temporada 2</p></figcaption></figure>
@@ -322,13 +412,15 @@ De **Agosto a Outubro**, passámos dos **550 membros** no Discord, lancei o **Al
 
 <figure><img src=".gitbook/assets/35_2026_t2_altar_sacrificio.png" alt=""><figcaption><p>Ago 2026 · Lançamento do Altar do Sacrifício (/altar) na Temporada 2</p></figcaption></figure>
 
+<figure><img src=".gitbook/assets/65_drive_2026_t2_627_unicos.png" alt=""><figcaption><p>28 Ago 2026 · Marco histórico: 627 jogadores únicos registados no servidor!</p></figcaption></figure>
+
 
 
 
 
 <figure><img src=".gitbook/assets/12_2026_t2_altar_blackout_plus.png" alt=""><figcaption><p>01 Set 2026 · Update de Setembro: /altar e novo VIP BlackOut+</p></figcaption></figure>
 
-
+<figure><img src=".gitbook/assets/66_drive_2026_t2_castelo_noite_shaders.png" alt=""><figcaption></figcaption></figure>
 
 
 
@@ -385,6 +477,14 @@ O próximo grande capítulo do BlackOut ainda está a ser escrito… fica atento
 ## ⚡Bem-vindo à Wiki do BlackOut!
 
 Este é o melhor servidor, que tu vais encontrar até hoje! Leia a wiki e fique a saber da historia! Este servidor contém, raças, torneios, clans, e um survival épico com itens customizados!
+
+
+
+<figure><img src=".gitbook/assets/48_drive_wiki_banner_oficial.png" alt=""><figcaption><p>Banner oficial da Wiki do BlackOut (arquivo Google Drive)</p></figcaption></figure>
+
+
+
+
 
 ***
 
