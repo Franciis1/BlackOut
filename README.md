@@ -420,7 +420,7 @@ De **Agosto a Outubro**, passámos dos **550 membros** no Discord, lancei o **Al
 
 <figure><img src=".gitbook/assets/12_2026_t2_altar_blackout_plus.png" alt=""><figcaption><p>01 Set 2026 · Update de Setembro: /altar e novo VIP BlackOut+</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/66_drive_2026_t2_castelo_noite_shaders.png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/66_drive_2026_t2_castelo_noite_shaders.png" alt="" width="188"><figcaption><p>21 Set 2026 · Castelo gótico do Spawn à noite com shaders e silhueta de dragão</p></figcaption></figure>
 
 
 
